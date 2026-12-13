@@ -41,7 +41,13 @@ namespace Uralstech.UShare.Editor
                 return;
             }
 
-            string plistPath = Path.Combine(report.summary.outputPath, "Info.plist");
+            PBXProject project = new();
+            string pathToBuiltProject = report.summary.outputPath;
+            project.ReadFromFile(PBXProject.GetPBXProjectPath(pathToBuiltProject));
+            
+            string mainTargetGuid = project.GetUnityMainTargetGuid();
+            string plistPath = Path.Combine(pathToBuiltProject,
+                project.GetBuildPropertyForAnyConfig(mainTargetGuid, "INFOPLIST_FILE"));
 
             PlistDocument plist = new();
             plist.ReadFromFile(plistPath);
