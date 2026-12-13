@@ -23,35 +23,20 @@ internal let logger: Logger = {
     } ?? Logger()
 }()
 
-internal func getUnityBaseClass() -> NSObject.Type? {
-    let bundlePath = Bundle.main.bundlePath.appending("/Frameworks/UnityFramework.framework")
-    guard let bundle = Bundle(path: bundlePath) else {
-        logger.error("Could not find Unity framework bundle!")
-        return nil
-    }
+@objc public final class UShareUnityBridge : NSObject {
     
-    guard let baseClass = bundle.principalClass as? NSObject.Type else {
-        logger.error("Could not get Unity framework base class!")
-        return nil
-    }
+    public static var rootViewControllerProvider: (() -> UIViewController?)?
     
-    return baseClass
+    @objc public static func setRootViewControllerProvider(_ provider: @escaping () -> UIViewController?) {
+        rootViewControllerProvider = provider
+    }
 }
 
 internal func getUnityRootViewController() -> UIViewController? {
-    guard let unityBaseClass = getUnityBaseClass() else {
-        logger.warning("Could not access Unity framework!")
-        return nil
+    if let viewController = UShareUnityBridge.rootViewControllerProvider?() as? UIViewController {
+        return viewController
     }
     
-    guard
-        let instance = unityBaseClass.value(forKey: "getInstance") as? NSObject,
-        let appController = instance.value(forKey: "appController") as? NSObject,
-        let viewController = appController.value(forKey: "rootViewController") as? UIViewController
-    else {
-        logger.error("Could not get root view controller from Unity!")
-        return nil
-    }
-    
-    return viewController
+    logger.error("Could not get root view controller from Unity bridge!")
+    return nil
 }

@@ -352,15 +352,6 @@ namespace Uralstech.UShare
             return AndroidInterop.GetFileURI(_androidNative!, path, authority);
         }
 
-        // internal so that ShareSheetManager can access this while it is deprecated.
-        [Obsolete("This method exists solely to make " + nameof(ShareSheetManager) + " backwards compatible.")]
-        internal void ShareFileURIsAndroid(AndroidJavaObject[] uris, string contentType, ShareOptions options)
-        {
-            if (!s_isAndroid) throw new PlatformNotSupportedException();
-            AndroidInterop.ShareURIs(_androidNative!, Environment.TickCount, uris, contentType,
-                options.Text, options.Title);
-        }
-
         #endregion
         
         #region TryShareBytes APIs

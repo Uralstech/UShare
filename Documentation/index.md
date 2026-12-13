@@ -11,7 +11,7 @@ Share sheet support for mobile platforms.
 
 ## Installation
 
-This package was made for Unity 6.0 and above. Built and tested in Unity 6.6.
+This package was made for Unity 6.0 and above. Built and tested in Unity 6.7.
 
 # [OpenUPM](#tab/openupm)
 
