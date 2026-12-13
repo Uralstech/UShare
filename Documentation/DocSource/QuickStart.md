@@ -4,9 +4,6 @@ The examples in this guide are for demonstration purposes and may not reflect pr
 
 This guide was last updated for UShare v2.1.0. UShare supports Android 6+ (API Level 23) and iOS 15+.
 
-> [!IMPORTANT]
-> The native iOS plugin does not yet support Unity's new Swift Xcode project type.
-
 ## Breaking Changes Notice
 
 UShare v2.0.0 introduces a new API centered around [`ShareSheetManagerV2`](~/api/Uralstech.UShare.ShareSheetManagerV2.yml).

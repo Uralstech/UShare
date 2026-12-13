@@ -4,17 +4,21 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Headers/UShare-Swift.h</key>
+		<data>
+		m7OFib+DyQoxo012JchvtqDi3lI=
+		</data>
 		<key>Info.plist</key>
 		<data>
-		OXMFBQlAmqwEYPey/ZPkECi/jHs=
+		4FjH94wlBbdu03LKC+O19bGlUMg=
 		</data>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		TazL0UUrAvRs+ZB0gxhGnTAew/Y=
+		YerKZQdXJSesCuF5Y8rO65aINb8=
 		</data>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		fEDsJCI37/J1rMWPY3eS7OzL2fI=
+		vtyQJpF60jR94n8DBQuMPy0l8kQ=
 		</data>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -22,19 +26,19 @@
 		</data>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fEDsJCI37/J1rMWPY3eS7OzL2fI=
+		vtyQJpF60jR94n8DBQuMPy0l8kQ=
 		</data>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		kdYItxNJEqdj1589pqr1P3g6n78=
+		jKs+kFvb+1U27X/3mJfcUb5NAJ4=
 		</data>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		TazL0UUrAvRs+ZB0gxhGnTAew/Y=
+		YerKZQdXJSesCuF5Y8rO65aINb8=
 		</data>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ryAZ+X5SDFulBMbVH1CgSsKBrRg=
+		KNWaWfGWEUsLNHQ3H5pKFCIi5ro=
 		</data>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -42,27 +46,38 @@
 		</data>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ryAZ+X5SDFulBMbVH1CgSsKBrRg=
+		KNWaWfGWEUsLNHQ3H5pKFCIi5ro=
 		</data>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		O8grChCgjmmGDJKgvPx5sYIvOi4=
+		tIQXwTWLqZ2IqYpLxu2PIJAAvy4=
+		</data>
+		<key>Modules/module.modulemap</key>
+		<data>
+		r5STICSvr0zWzagR2f/nbysAwYg=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Headers/UShare-Swift.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EQumlk/QN0+edAV9eONgAIks43aPGJqb1Qa4r7tsXLA=
+			</data>
+		</dict>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dck9crrSqxEmgt8PnWg+aRB4IEQQSyGsKj6VagAcH9E=
+			0NYQU5TzntY+irfkut7MrwnmBA+Nh8KscVyUzLKf3N4=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4zya1enawILEIoX7L1CcLfZfEIkfeDOrEY8azMbsGVw=
+			dYaRaOUPsHz2Sh9KFGag1rH19iHLUBRLqdY+B2i+Hxk=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -76,28 +91,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4zya1enawILEIoX7L1CcLfZfEIkfeDOrEY8azMbsGVw=
+			dYaRaOUPsHz2Sh9KFGag1rH19iHLUBRLqdY+B2i+Hxk=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iSCLcJOYMX28kX8PTdHiZ0aCZY1Ai7LwS4Qk5Ti2UCI=
+			IbJ+jTXuDaibhRtsT2X7UD4ELEFYmmxRaSApJhKwoJ0=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dck9crrSqxEmgt8PnWg+aRB4IEQQSyGsKj6VagAcH9E=
+			0NYQU5TzntY+irfkut7MrwnmBA+Nh8KscVyUzLKf3N4=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NqLt4LsCLks4tRhQgJd2Z+skjqcB6+W317Vd/vK1hv8=
+			1fgg+QEvjM7gy24534r8R6kiu63qrmCz1M03Ynu+mtk=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -111,14 +126,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NqLt4LsCLks4tRhQgJd2Z+skjqcB6+W317Vd/vK1hv8=
+			1fgg+QEvjM7gy24534r8R6kiu63qrmCz1M03Ynu+mtk=
 			</data>
 		</dict>
 		<key>Modules/UShare.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rvBrIR61Dy7MUHLHK2PWaoy/vFZA5NTp5g3EYfIf62Q=
+			xRkkySU3q0mU+DFAQd/KkSpFVM1w15Ou6Fc1TINaZc4=
+			</data>
+		</dict>
+		<key>Modules/module.modulemap</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			pLCtiJl3PImOhEQ38MjilVncOJv0E8EIesnczo7am/0=
 			</data>
 		</dict>
 	</dict>

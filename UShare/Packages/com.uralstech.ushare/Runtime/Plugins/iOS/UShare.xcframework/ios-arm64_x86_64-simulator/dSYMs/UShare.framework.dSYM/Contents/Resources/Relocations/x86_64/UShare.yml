@@ -2,8 +2,8 @@
 triple:          'x86_64-apple-darwin'
 binary-path:     '/Users/celeste/Library/Developer/Xcode/DerivedData/UShare-asthefwwjdmgkoazmgplxjvddstk/Build/Intermediates.noindex/ArchiveIntermediates/UShare/InstallationBuildProductsLocation/Library/Frameworks/UShare.framework/UShare'
 relocations:
-  - { offset: 0x556C5, size: 0x8, addend: 0x0, symName: _UShareVersionString, symObjAddr: 0x0, symBinAddr: 0x70A0, symSize: 0x0 }
-  - { offset: 0x556FC, size: 0x8, addend: 0x0, symName: _UShareVersionNumber, symObjAddr: 0x28, symBinAddr: 0x70C8, symSize: 0x0 }
+  - { offset: 0x556C5, size: 0x8, addend: 0x0, symName: _UShareVersionString, symObjAddr: 0x0, symBinAddr: 0x6E50, symSize: 0x0 }
+  - { offset: 0x556FC, size: 0x8, addend: 0x0, symName: _UShareVersionNumber, symObjAddr: 0x28, symBinAddr: 0x6E78, symSize: 0x0 }
   - { offset: 0x5573A, size: 0x8, addend: 0x0, symName: '_$s6UShare14ShareableImageC37activityViewControllerPlaceholderItemyypSo010UIActivityeF0CFTo', symObjAddr: 0x0, symBinAddr: 0x1510, symSize: 0x20 }
   - { offset: 0x5586F, size: 0x8, addend: 0x0, symName: '_$s6UShare14ShareableImageCfETo', symObjAddr: 0x100, symBinAddr: 0x1610, symSize: 0x50 }
   - { offset: 0x5589E, size: 0x8, addend: 0x0, symName: '_$s6UShare14ShareableImageCMa', symObjAddr: 0x150, symBinAddr: 0x1660, symSize: 0x20 }
@@ -97,9 +97,30 @@ relocations:
   - { offset: 0x59599, size: 0x8, addend: 0x0, symName: '_$s2os18OSLogInterpolationV06appendC0_6format7privacyySbyXA_AA0B10BoolFormatOAA0B7PrivacyVtFs5Int32Vycfu_TA', symObjAddr: 0x2F80, symBinAddr: 0x50F0, symSize: 0x20 }
   - { offset: 0x595C2, size: 0x8, addend: 0x0, symName: '_$ss5Int32VIegd_ABIegr_TRTA', symObjAddr: 0x2FC0, symBinAddr: 0x5110, symSize: 0x20 }
   - { offset: 0x595EB, size: 0x8, addend: 0x0, symName: '_$s2os14OSLogArgumentsV6appendyyxycs17FixedWidthIntegerRzlFySpys5UInt8VGz_SpySo8NSObjectCSgGSgzSpyypGSgztcfU_s5Int32V_Tg5TA', symObjAddr: 0x2FE0, symBinAddr: 0x5130, symSize: 0x40 }
-  - { offset: 0x59C7A, size: 0x8, addend: 0x0, symName: '_$s6UShare26getUnityRootViewControllerSo06UIViewF0CSgyF', symObjAddr: 0x0, symBinAddr: 0x52B0, symSize: 0x500 }
-  - { offset: 0x59D8F, size: 0x8, addend: 0x0, symName: '_$s6UShare6logger_WZ', symObjAddr: 0x500, symBinAddr: 0x57B0, symSize: 0x40 }
-  - { offset: 0x59DC9, size: 0x8, addend: 0x0, symName: '_$s6UShare6logger2os6LoggerVvpfiAEyXEfU_', symObjAddr: 0x540, symBinAddr: 0x57F0, symSize: 0x160 }
-  - { offset: 0x59E11, size: 0x8, addend: 0x0, symName: '_$s6UShare17getUnityBaseClassSo8NSObjectCmSgyF', symObjAddr: 0x6A0, symBinAddr: 0x5950, symSize: 0x3E0 }
-  - { offset: 0x59F37, size: 0x8, addend: 0x0, symName: ___swift_allocate_value_buffer, symObjAddr: 0xB10, symBinAddr: 0x5D60, symSize: 0x40 }
+  - { offset: 0x59C30, size: 0x8, addend: 0x0, symName: '_$s6UShare26getUnityRootViewControllerSo06UIViewF0CSgyF', symObjAddr: 0x0, symBinAddr: 0x52B0, symSize: 0x190 }
+  - { offset: 0x59C7A, size: 0x8, addend: 0x0, symName: '_$s6UShare26getUnityRootViewControllerSo06UIViewF0CSgyF', symObjAddr: 0x0, symBinAddr: 0x52B0, symSize: 0x190 }
+  - { offset: 0x59CDD, size: 0x8, addend: 0x0, symName: '_$s6UShare6logger_WZ', symObjAddr: 0x190, symBinAddr: 0x5440, symSize: 0x40 }
+  - { offset: 0x59D17, size: 0x8, addend: 0x0, symName: '_$s6UShare6logger2os6LoggerVvpfiAEyXEfU_', symObjAddr: 0x1D0, symBinAddr: 0x5480, symSize: 0x150 }
+  - { offset: 0x59E59, size: 0x8, addend: 0x0, symName: '_$sSo16UIViewControllerCSgIego_SgWOe', symObjAddr: 0x3F0, symBinAddr: 0x56A0, symSize: 0x20 }
+  - { offset: 0x59E6D, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvpZACmTK', symObjAddr: 0x450, symBinAddr: 0x5700, symSize: 0x90 }
+  - { offset: 0x59E85, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvpZACmTk', symObjAddr: 0x4E0, symBinAddr: 0x5790, symSize: 0xB0 }
+  - { offset: 0x59E9D, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCfETo', symObjAddr: 0x720, symBinAddr: 0x59D0, symSize: 0x10 }
+  - { offset: 0x59EC8, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCMa', symObjAddr: 0x750, symBinAddr: 0x5A00, symSize: 0x20 }
+  - { offset: 0x59EDC, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor, symObjAddr: 0x770, symBinAddr: 0x5A20, symSize: 0x20 }
+  - { offset: 0x59EFB, size: 0x8, addend: 0x0, symName: '_$sSo16UIViewControllerCSgIeyBa_ACIego_TRTA', symObjAddr: 0x790, symBinAddr: 0x5A40, symSize: 0x20 }
+  - { offset: 0x59F24, size: 0x8, addend: 0x0, symName: ___swift_closure_destructor.2, symObjAddr: 0x7B0, symBinAddr: 0x5A60, symSize: 0x20 }
+  - { offset: 0x59F43, size: 0x8, addend: 0x0, symName: '_$sSo16UIViewControllerCSgIegr_ACIego_TRTA', symObjAddr: 0x7D0, symBinAddr: 0x5A80, symSize: 0x30 }
+  - { offset: 0x59F77, size: 0x8, addend: 0x0, symName: '_$sSo16UIViewControllerCSgIego_ACIegr_TRTA', symObjAddr: 0x800, symBinAddr: 0x5AB0, symSize: 0x20 }
+  - { offset: 0x59FA0, size: 0x8, addend: 0x0, symName: ___swift_allocate_value_buffer, symObjAddr: 0x840, symBinAddr: 0x5AD0, symSize: 0x40 }
+  - { offset: 0x59FB4, size: 0x8, addend: 0x0, symName: '_$s2os6LoggerVSgWOh', symObjAddr: 0x8C0, symBinAddr: 0x5B10, symSize: 0x40 }
+  - { offset: 0x5A0B1, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvgZ', symObjAddr: 0x320, symBinAddr: 0x55D0, symSize: 0x50 }
+  - { offset: 0x5A0D2, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvsZ', symObjAddr: 0x390, symBinAddr: 0x5640, symSize: 0x60 }
+  - { offset: 0x5A103, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvMZ', symObjAddr: 0x410, symBinAddr: 0x56C0, symSize: 0x30 }
+  - { offset: 0x5A124, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC26rootViewControllerProviderSo06UIViewF0CSgycSgvMZ.resume.0', symObjAddr: 0x440, symBinAddr: 0x56F0, symSize: 0x10 }
+  - { offset: 0x5A151, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC29setRootViewControllerProvideryySo06UIViewG0CSgycFZ', symObjAddr: 0x590, symBinAddr: 0x5840, symSize: 0x60 }
+  - { offset: 0x5A1B6, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeC29setRootViewControllerProvideryySo06UIViewG0CSgycFZTo', symObjAddr: 0x5F0, symBinAddr: 0x58A0, symSize: 0x80 }
+  - { offset: 0x5A1EB, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCACycfC', symObjAddr: 0x670, symBinAddr: 0x5920, symSize: 0x20 }
+  - { offset: 0x5A1FF, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCACycfc', symObjAddr: 0x690, symBinAddr: 0x5940, symSize: 0x30 }
+  - { offset: 0x5A237, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCACycfcTo', symObjAddr: 0x6C0, symBinAddr: 0x5970, symSize: 0x30 }
+  - { offset: 0x5A26C, size: 0x8, addend: 0x0, symName: '_$s6UShare0A11UnityBridgeCfD', symObjAddr: 0x6F0, symBinAddr: 0x59A0, symSize: 0x30 }
 ...
