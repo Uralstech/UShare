@@ -2,7 +2,7 @@
 
 The examples in this guide are for demonstration purposes and may not reflect production best practices.
 
-This guide was last updated for UShare v2.0.0. UShare supports Android 6+ (API Level 23) and iOS 15+.
+This guide was last updated for UShare v2.1.0. UShare supports Android 6+ (API Level 23) and iOS 15+.
 
 > [!IMPORTANT]
 > The native iOS plugin does not yet support Unity's new Swift Xcode project type.
@@ -11,7 +11,7 @@ This guide was last updated for UShare v2.0.0. UShare supports Android 6+ (API L
 
 UShare v2.0.0 introduces a new API centered around [`ShareSheetManagerV2`](~/api/Uralstech.UShare.ShareSheetManagerV2.yml).
 
-The previous `ShareSheetManager` has been sealed and deprecated. Existing applications will continue to work without modification, but new projects should use `ShareSheetManagerV2`.
+`ShareSheetManager` has been removed in v2.1.0, use `ShareSheetManagerV2` instead.
 
 The new API adds:
 
@@ -24,7 +24,10 @@ Unlike previous versions, temporary files are **no longer deleted automatically*
 
 ## Gradle Template Setup
 
-Since this package aims to use the latest stable version of core KTX, your app's launcher must be compiled against API level 37 or higher:
+> [!NOTE] 
+> If you're on Unity 6.7+, you can set the "Compile API Level" setting in Player Settings -> Other Settings -> Identification to Android 17 or higher and skip this step.
+
+Since this package aims to use the latest stable version of core KTX, your app must be compiled against API level 37 or higher:
 
 - Under Player -> Publishing Settings, check "Custom Main Gradle Template" and "Custom Launcher Gradle Template" if they are unchecked.
 - Open the `launcherTemplate.gradle` file created in Assets -> Plugins -> Android, and change this line:
